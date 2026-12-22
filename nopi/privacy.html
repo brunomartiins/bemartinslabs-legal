@@ -36,9 +36,9 @@
         <a href="support.html">Support</a>
       </nav>
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: December 20, 2026</p>
+      <p class="updated">Last updated: December 22, 2026</p>
 
-      <p>Nopi is a no-contact streak app for iPhone. In short: what you write and track stays on your iPhone. Only subscription information is processed by others: Apple and RevenueCat.</p>
+      <p>Nopi is a no-contact streak app for iPhone. In short: what you write stays on your iPhone. Apple and RevenueCat process your subscription, and PostHog processes usage statistics tied to a random ID, never to your name.</p>
 
       <h2>No account</h2>
       <p>You do not need an account to use Nopi, and we do not run our own server.</p>
@@ -46,19 +46,33 @@
       <h2>Information that stays on your device</h2>
       <ul>
         <li>The name you choose to enter, if any.</li>
-        <li>Your onboarding answers, reasons and triggers.</li>
-        <li>Your streak, relapses, urge log, plan progress, reminders and settings.</li>
+        <li>Your reason, notes, letters and anything else you type.</li>
+        <li>The exact dates of your last contact and relapses.</li>
+        <li>Your urge log entries, including the feelings and triggers you save in them.</li>
+        <li>Your plan progress, reminders and settings.</li>
       </ul>
-      <p>None of this is sent to us, to RevenueCat or to anyone else. Deleting the app deletes it, unless your device or iCloud backup keeps a copy. Nopi has no cloud sync.</p>
+      <p>We cannot see or recover this information. Some actions and multiple-choice answers also create a usage event with a fixed category or range, as described under "Usage statistics" below. "Export my data" creates a file only when you ask for it, and you choose where it goes. "Delete all data" in Settings erases what is on your device, and so does deleting the app, unless your device or iCloud backup keeps a copy. Nopi has no cloud sync.</p>
 
       <h2>Reminders and widgets</h2>
       <p>Reminders are scheduled locally on your iPhone, with no remote notification service. Widgets read your streak from a shared container on your iPhone.</p>
 
-      <h2>No analytics, ads or tracking</h2>
-      <p>Nopi contains no analytics or advertising SDK, does not track you across apps or websites, and does not access your contacts, photos, location or advertising identifier.</p>
+      <h2>Usage statistics and PostHog</h2>
+      <p>We use PostHog, Inc. to understand how Nopi is used, improve it and fix errors. Events carry a random ID created on your device. They may include:</p>
+      <ul>
+        <li>App opens, onboarding steps, some of the screens you open, and paywall and purchase steps.</li>
+        <li>Your multiple-choice onboarding answers as fixed categories: type of situation, a range for the time since last contact, the kinds of triggers you tick, your hardest time of day, whether you need to stay in touch for something essential, which suggested rules you pick, a low, mid or high urge level, how you felt after the practice exercise, and the pattern type we show you.</li>
+        <li>Actions in the app: opening, finishing or leaving the panic flow; logging an urge (outcome and a low, mid or high level) or a relapse (a range for the streak length); completing a plan day; milestones and rewards; whether reminders are allowed; theme changes; and deleting your data.</li>
+        <li>Your subscription state, a range for your streak length and whether onboarding is finished.</li>
+        <li>Error codes, and technical information such as device model, operating system and app version.</li>
+      </ul>
+      <p>We never send PostHog your name, your reason, anything you type, exact dates, your urge log entries, or whether you opened Crisis help. There is no session recording and no automatic capture of screens or taps.</p>
+      <p>Network requests expose your IP address to the receiving service. PostHog may keep it and derive an approximate location, such as city, region or country. Nopi never asks for GPS or precise location. PostHog stores this information in the United States and handles it under its <a href="https://posthog.com/privacy">Privacy Policy</a>.</p>
+
+      <h2>No ads or tracking</h2>
+      <p>Nopi shows no ads, contains no advertising SDK and does not track you across other companies' apps or websites. It does not access your contacts, photos, precise location or advertising identifier. We do not share usage statistics with advertisers or data brokers.</p>
 
       <h2>Purchases and RevenueCat</h2>
-      <p>Nopi Pro is a subscription. Payments are processed by Apple; we never receive your payment-card details. We use RevenueCat, Inc. to validate purchases, restore access, prevent fraud and understand aggregate purchase performance.</p>
+      <p>Nopi Premium is a subscription. Payments are processed by Apple; we never receive your payment-card details. We use RevenueCat, Inc. to validate purchases, restore access, prevent fraud and understand aggregate purchase performance.</p>
       <p>RevenueCat may process:</p>
       <ul>
         <li>A randomly generated app user ID.</li>
@@ -71,10 +85,13 @@
       <p>If you email us, we receive your address and what you write. We use it only to reply and keep it only as long as needed to help you.</p>
 
       <h2>Retention and deletion</h2>
-      <p>Information on your device stays until you delete it or the app. Purchase records held by Apple and RevenueCat are not erased by deleting the app, and may be retained to validate subscriptions, prevent fraud and meet legal obligations. Contact us to request access or deletion.</p>
+      <p>Information on your device stays until you delete it or the app. "Delete all data" also replaces the random analytics ID, so later events are not connected to earlier ones. Records already held by PostHog, RevenueCat and Apple are not erased by deleting the app. Usage statistics are kept according to the retention settings of our PostHog project. Purchase records may be retained to validate subscriptions, prevent fraud and meet legal obligations. Contact us to request access or deletion; because these records use random IDs, we may need extra information to find yours.</p>
 
       <h2>Children</h2>
       <p>Nopi is not directed to children under 13, and we do not knowingly collect personal information from them.</p>
+
+      <h2>Why we process information</h2>
+      <p>We process purchases to provide the subscription you ask for, and usage statistics based on our legitimate interest in understanding and improving Nopi. You can object to the use of statistics by contacting us.</p>
 
       <h2>Your rights</h2>
       <p>Depending on where you live, including the EU, UK, Brazil (LGPD) and California, you may have rights to access, correct, delete, restrict or object to processing of your personal information. Contact us and we will help. You may also complain to your local data protection authority. We do not sell or rent your information.</p>
